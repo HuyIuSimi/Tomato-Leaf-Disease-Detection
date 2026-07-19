@@ -1,0 +1,9 @@
+numpy==2.4.3
+opencv-python==4.13.0.92
+scikit-image==0.26.0
+scikit-learn==1.8.0
+seaborn==0.13.2
+matplotlib==3.10.9
+tqdm==4.67.3
+wandb==0.27.1
+python-dotenv==1.2.2

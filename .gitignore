@@ -1,0 +1,27 @@
+# Dataset (tai rieng, khong push len git)
+data/
+demo_images/
+
+# Secrets
+.env
+
+# WandB local logs
+wandb/
+
+# Python
+__pycache__/
+*.pyc
+
+# Feature cache (tu sinh lai khi chay)
+cache/
+
+# Outputs (tu sinh lai khi chay)
+results/
+*.png
+
+# Tai lieu / ghi chu rieng (khong push)
+CLAUDE.md
+BAO_CAO_THUC_NGHIEM.md
+memory/
+report/
+submission_wandb/
